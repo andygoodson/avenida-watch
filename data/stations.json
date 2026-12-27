@@ -1,6 +1,6 @@
 {
  "threshold": 1413,
- "updated_utc": "2026-12-27T15:19:15Z",
+ "updated_utc": "2026-12-27T18:19:45Z",
  "stations": [
   {
    "key": "northbeach",
@@ -473,7 +473,7 @@
    ],
    "status": "open",
    "priority_max": 1,
-   "status_checked_utc": "2026-12-27T15:18:37Z"
+   "status_checked_utc": "2026-12-27T18:19:06Z"
   },
   {
    "key": "lifeguard",
@@ -958,7 +958,7 @@
    ],
    "status": "open",
    "priority_max": 1,
-   "status_checked_utc": "2026-12-27T15:18:37Z"
+   "status_checked_utc": "2026-12-27T18:19:06Z"
   },
   {
    "key": "avenida",
@@ -1731,7 +1731,7 @@
    ],
    "status": "open",
    "priority_max": 1,
-   "status_checked_utc": "2026-12-27T15:18:37Z"
+   "status_checked_utc": "2026-12-27T18:19:06Z"
   },
   {
    "key": "guardshack",
@@ -2456,7 +2456,7 @@
    ],
    "priority_max": 1,
    "status": "open",
-   "status_checked_utc": "2026-12-27T15:18:37Z"
+   "status_checked_utc": "2026-12-27T18:19:06Z"
   },
   {
    "key": "carnation",
@@ -3149,7 +3149,7 @@
    ],
    "priority_max": 1,
    "status": "open",
-   "status_checked_utc": "2026-12-27T15:18:37Z"
+   "status_checked_utc": "2026-12-27T18:19:06Z"
   }
  ]
 }
